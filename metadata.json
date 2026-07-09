@@ -1,0 +1,6 @@
+{
+  "name": "PGNI Lampung",
+  "description": "Sistem Informasi & Registrasi Guru Ngaji Persatuan Guru Ngaji Indonesia (PGNI) Provinsi Lampung",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
